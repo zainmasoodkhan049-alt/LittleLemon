@@ -1,0 +1,20 @@
+[
+  {
+    "model": "restaurant.booking",
+    "pk": 1,
+    "fields": {
+      "first_name": "Jimmy Dee",
+      "reservation_date": "2022-12-13",
+      "reservation_slot": 19
+    }
+  },
+  {
+    "model": "restaurant.booking",
+    "pk": 2,
+    "fields": {
+      "first_name": "Jane Doe",
+      "reservation_date": "2022-12-13",
+      "reservation_slot": 17
+    }
+  }
+]
